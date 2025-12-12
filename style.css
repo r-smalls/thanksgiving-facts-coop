@@ -1,0 +1,156 @@
+@import url('https://fonts.googleapis.com/css?family=Lora|Tangerine:700&display=swap');
+
+/* First URL for Halloween second for thanksgiving
+https://www.saversplanet.com/pics/twilighthalloween_big.jpg
+http://www.ifastime.com/wp-content/uploads/2015/11/wallpaper-10.jpg
+*/
+
+/*  
+font-family: 'Tangerine', cursive;
+font-family: 'Lora', serif;
+*/
+
+* {
+  transition: 1s;
+}
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+  font-family: 'Lora', serif;
+  line-height: 1.5rem;
+}
+header {
+  background: #ffa500
+    url("https://wonderfulengineering.com/wp-content/uploads/2016/02/Autumn-wallpaper-38.jpg");
+  background-size: cover;
+  padding: 25px;
+  height: 200px;
+}
+
+h1 {
+  color: #fff;
+  background: rgba(0,95,0, 0.65);
+  padding: 15px 25px;
+  margin-left: 100px;
+  transform: translateX(-135px) translateY(65px);
+  display: inline-block;
+  border-radius: 10px;
+}
+
+h1, h2 {
+font-family: 'Tangerine', cursive;
+  font-size: 4em;
+  line-height: 0.65em;
+}
+
+h2 {
+  border-bottom: 1px solid;
+}
+
+section {
+  padding: 15px;
+  margin: 10px;
+}
+
+section + p {
+  margin-top: 100px;
+}
+
+section:nth-of-type(even) {
+  background: #741C04;
+  color: #fff
+}
+
+section:nth-of-type(3) {
+  background: #BF984E;
+}
+
+footer {
+  background: #ffa500;
+  padding: 5px 20px;
+    font-weight: bold;
+}
+
+footer a {
+  color: #000;
+  }
+
+footer a:hover {
+  color: #741C04;
+}
+
+
+footer ul  {
+  list-style-type: none;
+}
+
+/* CSS grid */
+
+main {
+  display: grid;
+  grid-template-columns: 4fr 4fr 4fr;
+  grid-template-rows: auto;
+  grid-template-areas:
+ "history first-meal origin"
+     "celebration squanto squanto"  
+    ;
+}
+
+
+main section:nth-of-type(1) {
+  grid-area: history;
+}
+
+main section:nth-of-type(2) {
+  grid-area: first-meal;
+}
+
+main section:nth-of-type(3) {
+  grid-area: origin;
+}
+
+main section:nth-of-type(4) {
+  grid-area: celebration;
+}
+
+main section:nth-of-type(5) {
+  grid-area: squanto;
+}
+
+
+@media only screen and (max-width: 576px) {
+
+  main {
+    display: grid;
+    grid-template-columns: 12fr;
+    grid-template-rows: auto;
+    grid-template-areas:
+      "history" 
+      "first-meal" 
+      "origin"
+      "celebration"
+      "squanto";
+  }
+
+  h1 {
+    padding: 5px 15px;
+    margin-left: 0px;
+    transform: none;
+    transform: translateY(65px);;
+  }
+
+}
+
+@media only screen and (max-width: 458px) {
+
+  h1 {
+    padding: 5px 15px;
+    margin-left: 0px;
+    transform: none;
+    transform: translateY(65px);;
+    font-size: 48px;
+  }
+
+}
